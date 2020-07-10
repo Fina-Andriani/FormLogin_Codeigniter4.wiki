@@ -49,4 +49,8 @@ Berikut adalah tampilan register
 Dan juga membuka browser dengan alamat localhost/loginc4/public/user
 Berikut adalah tampilan login
 ![24](https://user-images.githubusercontent.com/62319630/86529923-9c266300-bede-11ea-9d34-c0f2b342e231.JPG)
+berikut adalah tampilan jika saat melakukan login salah, maka akan muncul alert peringatan
+![26](https://user-images.githubusercontent.com/62319630/87110025-46600b00-c290-11ea-86bc-18fa65f3dd95.JPG)
+berikut adalah tampilan jika melakukan login benar, akan menuju ke halamanan berhasil.html
+![27](https://user-images.githubusercontent.com/62319630/87110031-48c26500-c290-11ea-8ff0-23c89e4a4d33.JPG)
 
